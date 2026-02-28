@@ -1,0 +1,14 @@
+#########串联双LED点阵屏幕demo####################
+点阵购买链接：
+http://www.hellostem.cn/?ljiliechuanganqipeijiandeng/212.html
+搭配USB转SPI模块（CH347）使用：
+
+主程序:
+gcc -O2 -Wall anyverse.c -o max7219_anyverse -lch347
+sudo ./max7219_anyverse /dev/hidraw1
+
+校准屏幕程序:
+calibrate.c
+
+初始测试屏幕程序:
+max7219_demo.c
